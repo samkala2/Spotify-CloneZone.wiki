@@ -11,7 +11,7 @@
 
 * index on email, unique: true
 * index on session_token, unique: true
-* Users has many Playlists
+* Users has many playlists
 
 
 ## `songs` 
