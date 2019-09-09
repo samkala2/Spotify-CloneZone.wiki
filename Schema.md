@@ -2,9 +2,9 @@
 
 |Column Name | Data Type | Details |
 |------------| --------- | ------- |
-|id          |	integer  | not null primary key, indexed|
-|username    |	string	 | not null|
-|email	     |  string	 | not null, unique|
+|`id`        |	integer  | not null primary key, indexed|
+|`username`  |	string	 | not null|
+|`email`     |  string	 | not null, unique|
 |password_digest| string | not null|
 |session_token|	string   | not null, unique|
 
