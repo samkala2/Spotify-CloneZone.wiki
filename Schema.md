@@ -1,6 +1,6 @@
-### Users
+# 
 
-Column Name	Data Type	Details
+### Column Name	 Data Type	Details
 id	integer	not null, primary key, indexed
 first_name	string	not null
 last_name	string	not null
