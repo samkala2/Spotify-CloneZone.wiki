@@ -11,20 +11,7 @@
 * index on email, unique: true
 * index on session_token, unique: true
 * Users has many playlists
-
-
-## `songs` 
-
-|Column Name | Data Type | Details |
-|------------| --------- | ------- |
-|id          |	integer  | not null primary key, indexed|
-|title       |	string   | not null|
-|album_id    |	integer	 | not null|
-|artist_id   |  integer	 | not null|
-
-* index on title, album_id, artist_id
-* Song belongs to album, to artist
-* Song has many playlists
+* Users has many followed artists
 
 
 ## `artists` 
@@ -40,6 +27,21 @@
 * Artist has many albums
 
 
+
+## `songs` 
+
+|Column Name | Data Type | Details |
+|------------| --------- | ------- |
+|id          |	integer  | not null primary key, indexed|
+|title       |	string   | not null|
+|album_id    |	integer	 | not null|
+|artist_id   |  integer	 | not null|
+
+* index on title, album_id, artist_id
+* Song belongs to album, to artist
+* Song belongs to many playlists
+
+
 ## `albums` 
 
 |Column Name | Data Type | Details |
@@ -51,6 +53,7 @@
 * index on artist_id
 * Album belongs to an artist
 * Album has many songs
+
 
 
 ## `playlists` 
