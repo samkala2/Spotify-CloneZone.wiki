@@ -10,8 +10,8 @@
 
 * index on email, unique: true
 * index on session_token, unique: true
-* Users has many playlists
-* Users has many followed artists
+* users has many playlists
+* users has many followed artists
 
 
 ## `artists` 
