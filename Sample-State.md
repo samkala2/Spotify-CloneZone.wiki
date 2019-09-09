@@ -16,13 +16,13 @@
         songs: {
             1: {
                 id: 1,
-                title: "Lose Yourself"
+                title: "Lose Yourself",
                 albumId: 2,
                 artistId: 56,
             },
             3: {
                 id: 3,
-                title: "My Name Is"
+                title: "My Name Is",
                 albumId: 4,
                 artistId: 56,
             }
