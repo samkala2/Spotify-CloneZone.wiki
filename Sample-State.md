@@ -12,7 +12,7 @@
                 id: 56,
                 name: "Eminem"
             }
-        }
+        },
         songs: {
             1: {
                 id: 1,
