@@ -24,7 +24,7 @@
 
 * index `on title, name`
 * artist has many `songs`
-* artist `has many albums
+* artist `has many albums`
 
 
 
