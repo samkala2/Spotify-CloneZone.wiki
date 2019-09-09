@@ -69,6 +69,22 @@
 * Playlist has many songs
 
 
+
+## `playlist songs` 
+
+|Column Name | Data Type | Details |
+|------------| --------- | ------- |
+|id          |	integer  | not null primary key, indexed|
+|playlist_id |	integer   | not null|
+|song_id |	integer   | not null|
+
+
+* index on playlist_id, song_id
+* Playlist Song belongs to a playlist
+* Playlist Song belongs to a song
+
+
+
 ## `follows` 
 
 |Column Name | Data Type | Details |
