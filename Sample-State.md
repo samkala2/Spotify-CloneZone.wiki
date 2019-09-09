@@ -42,7 +42,7 @@
             6: {
                 id: 6,
                 userId: 33,
-            }
+            },
             8: {
                 id: 8,
                 userId: 33
@@ -54,7 +54,7 @@
                 playlistId: 33,
                 songId: 44,
                 songTitle: "First Title"
-            }
+            },
             8: {
                 id: 8,
                 playlistId: 33,
@@ -62,19 +62,21 @@
                 songTitle: "Second Title"
             }
     },
+
     follows: {
             5: {
                 id: 5,
                 userId: 54,
                 artistId: 71,
-            }
+            },
             8: {
                 id: 8,
                 userId: 54,
                 artistId: 77,
             }
     },
+
     session: { currentUserId: 1 }
+
     }
-}
 }
