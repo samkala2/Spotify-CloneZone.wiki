@@ -27,7 +27,7 @@ User is able to follow an artist
 ## 7. Production README (NB: check out the sample production README)
 
 
-# `Extra Features`
+### `Extra Features`
 
 ## 8. Like a song
 User is able to like a song successfully
