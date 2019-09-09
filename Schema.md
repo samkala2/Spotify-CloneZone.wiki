@@ -10,8 +10,8 @@
 
 * index on email, unique: true
 * index on session_token, unique: true
-* users has many playlists
-* users has many followed artists
+* user has many playlists
+* user has many followed artists
 
 
 ## `artists` 
@@ -23,8 +23,8 @@
 
 
 * index on title, name
-* Artist has many songs
-* Artist has many albums
+* artist has many songs
+* artist has many albums
 
 
 
@@ -38,8 +38,8 @@
 |artist_id   |  integer	 | not null|
 
 * index on title, album_id, artist_id
-* Song belongs to album, to artist
-* Song belongs to many playlists
+* song belongs to album, to artist
+* song belongs to many playlists
 
 
 ## `albums` 
@@ -51,8 +51,8 @@
 
 
 * index on artist_id
-* Album belongs to an artist
-* Album has many songs
+* album belongs to an artist
+* album has many songs
 
 
 
@@ -65,8 +65,8 @@
 
 
 * index on user_id
-* Playlist belongs to a user
-* Playlist has many songs
+* playlist belongs to a user
+* playlist has many songs
 
 
 
@@ -80,8 +80,8 @@
 
 
 * index on playlist_id, song_id
-* Playlist Song belongs to a playlist
-* Playlist Song belongs to a song
+* playlist Song belongs to a playlist
+* playlist Song belongs to a song
 
 
 
@@ -95,7 +95,7 @@
 
 
 * index on user_id, artist_id
-* Follows belongs to a user, and belongs to an artist
+* follows belongs to a user, and belongs to an artist
 
 
 
