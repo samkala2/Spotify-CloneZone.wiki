@@ -39,3 +39,7 @@
 *  `/WebLauncherHome/createPlaylist
   *`CreatePlaylistComponent`
 
+*  `/WebLauncherHome/search
+  *`SearchComponent`
+
+
