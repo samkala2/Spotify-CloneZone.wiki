@@ -36,10 +36,10 @@
     * `WeblauncherMainpodcasts`
     * `SongPlayerFooter`
 
-*  `/WebLauncherHome/createPlaylist
-  *`CreatePlaylistComponent`
+* `/WebLauncherHome/createPlaylist
+  * `CreatePlaylistComponent`
 
-*  `/WebLauncherHome/search
+* `/WebLauncherHome/search
   * `SearchComponent`
 
 
