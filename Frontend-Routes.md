@@ -8,7 +8,7 @@
 ## Main Components
 * `/`
   * `HomeWelcome`
-  * `WebPlayerLaunch`
+  * `WebPlayerLaunchButton`
 * `/login`
   * `SessionForm`
 * `/signup`
@@ -36,5 +36,6 @@
     * `WeblauncherMainpodcasts`
     * `SongPlayerFooter`
 
-
+*  `/WebLauncherHome/createPlaylist
+  *`CreatePlaylistComponent`
 
