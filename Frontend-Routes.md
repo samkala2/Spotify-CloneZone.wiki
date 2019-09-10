@@ -17,26 +17,24 @@
   * `ProfileWelcome`
   * `AccountOverviewComponent`
   * `Account Overview`
+
 * `/WebLauncherHome/featured`
-  *`WebLauncherComponent`
+  * `WebLauncherComponent`
     * `WebPlayerSidebar`
     * `WeblauncherMainfeatured`
     * `SongPlayer`
 
 * `/WebLauncherHome/charts`
-  *`WebLauncherComponent`
+  * `WebLauncherComponent`
     * `WebPlayerSidebar`
     * `WeblauncherMaincharts`
     * `SongPlayerFooter`
 
-* `/WebLauncherHome/Podcats`
-  *`WebLauncherComponent`
+* `/WebLauncherHome/Podcasts`
+  * `WebLauncherComponent`
     * `WebPlayerSidebar`
-    * `WeblauncherMaincharts`
+    * `WeblauncherMainpodcasts`
     * `SongPlayerFooter`
-/post/:postId/edit
-PostForm
-/users/:userId/friends
-FriendsComponent
+
 
 
