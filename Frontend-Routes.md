@@ -43,27 +43,27 @@
   * `SearchComponent`
 
 
-* `/WebLauncherHome/search/:searchedWord
+* `/WebLauncherHome/search/:searchedWord`
   * `WebLauncherComponent`
     * `WebPlayerSidebar`
     * `TopResultComponent`
     * `SongPlayerFooter`
 
 
-* `/WebLauncherHome/search/:searchedWord/artists
+* `/WebLauncherHome/search/:searchedWord/artists`
   * `WebLauncherComponent`
     * `WebPlayerSidebar`
     * `ResultArtistsComponent`
     * `SongPlayerFooter`
 
 
-* `/WebLauncherHome/search/:searchedWord/songs
+* `/WebLauncherHome/search/:searchedWord/songs`
   * `WebLauncherComponent`
     * `WebPlayerSidebar`
     * `ResultSongsComponent`
     * `SongPlayerFooter`
 
-* `/WebLauncherHome/search/:searchedWord/albums
+* `/WebLauncherHome/search/:searchedWord/albums`
   * `WebLauncherComponent`
     * `WebPlayerSidebar`
     * `ResultAlbumsComponent`
