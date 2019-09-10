@@ -6,19 +6,20 @@
     * `Footer`
 
 ## Main Components
-/
-NewsFeed
-PostForm
-/login
-SessionForm
-/signup
-SessionForm
-/users/:userId/
-ProfileComponent
-PostForm
-CommentForm
-PostIndex
+* `/`
+  * `HomeWelcome`
+  * `WebPlayerLaunch`
+* `/login`
+  * `SessionForm`
+* `/signup`
+  * `SessionForm`
+
+
 /post/:postId/edit
 PostForm
 /users/:userId/friends
 FriendsComponent
+
+
+* `/users/:userId/`
+  * `ProfileComponent`
