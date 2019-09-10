@@ -1,6 +1,6 @@
 ## Component Tree
 * Root
-1. App
+  * * 1. App
 NavBar
 /Main Components/
 Footer
