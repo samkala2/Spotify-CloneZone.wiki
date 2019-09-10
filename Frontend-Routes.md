@@ -43,3 +43,41 @@
   * `SearchComponent`
 
 
+* `/WebLauncherHome/search/:searchedWord
+  * `WebLauncherComponent`
+    * `WebPlayerSidebar`
+    * `TopResultComponent`
+    * `SongPlayerFooter`
+
+
+* `/WebLauncherHome/search/:searchedWord/artists
+  * `WebLauncherComponent`
+    * `WebPlayerSidebar`
+    * `ResultArtistsComponent`
+    * `SongPlayerFooter`
+
+
+* `/WebLauncherHome/search/:searchedWord/songs
+  * `WebLauncherComponent`
+    * `WebPlayerSidebar`
+    * `ResultSongsComponent`
+    * `SongPlayerFooter`
+
+* `/WebLauncherHome/search/:searchedWord/albums
+  * `WebLauncherComponent`
+    * `WebPlayerSidebar`
+    * `ResultAlbumsComponent`
+    * `SongPlayerFooter`
+
+
+
+
+* `/WebLauncherHome/search/artist/:artistId`
+  * `WebLauncherComponent`
+    * `WebPlayerSidebar`
+    * `ArtistWelcomeComponent`
+    * `SongPlayerFooter`
+
+
+
+
