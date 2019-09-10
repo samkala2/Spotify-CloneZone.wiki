@@ -1,9 +1,9 @@
 ## Component Tree
-* Root
-  * * 1. App
-NavBar
-/Main Components/
-Footer
+* `Root`
+  * `App`
+    * `NavBar`
+    * /Main Components/
+    * `Footer`
 Main Components
 /
 NewsFeed
