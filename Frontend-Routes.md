@@ -14,25 +14,25 @@
 * `/signup`
   * `SessionForm`
 * `/users/:userId/`
-  * `ProfileWelcome'
+  * `ProfileWelcome`
   * `AccountOverviewComponent`
   * `Account Overview`
 * `/WebLauncherHome/featured`
   *`WebLauncherComponent`
     * `WebPlayerSidebar`
-    * `WeblauncherMainfeatured'
+    * `WeblauncherMainfeatured`
     * `SongPlayer`
 
 * `/WebLauncherHome/charts`
   *`WebLauncherComponent`
     * `WebPlayerSidebar`
-    * `WeblauncherMaincharts'
+    * `WeblauncherMaincharts`
     * `SongPlayerFooter`
 
 * `/WebLauncherHome/Podcats`
   *`WebLauncherComponent`
     * `WebPlayerSidebar`
-    * `WeblauncherMaincharts'
+    * `WeblauncherMaincharts`
     * `SongPlayerFooter`
 /post/:postId/edit
 PostForm
