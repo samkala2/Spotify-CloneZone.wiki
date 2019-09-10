@@ -40,6 +40,6 @@
   *`CreatePlaylistComponent`
 
 *  `/WebLauncherHome/search
-  *`SearchComponent`
+  * `SearchComponent`
 
 
