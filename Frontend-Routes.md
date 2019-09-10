@@ -4,7 +4,8 @@
     * `NavBar`
     * /Main Components/
     * `Footer`
-Main Components
+
+## Main Components
 /
 NewsFeed
 PostForm
