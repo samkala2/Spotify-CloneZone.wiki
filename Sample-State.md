@@ -1,3 +1,5 @@
+
+```javascript
 {
     entities: {
         users: {
@@ -80,3 +82,4 @@
 
     }
 }
+```
