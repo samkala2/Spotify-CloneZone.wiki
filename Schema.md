@@ -2,7 +2,7 @@
 
 |Column Name | Data Type | Details |
 |------------| --------- | ------- |
-|`id`        |	integer  | not null primary key, indexed|
+|`id`        |	integer  | not null, primary key, indexed|
 |`username`  |	string	 | not null|
 |`email`     |  string	 | not null, unique|
 |`password_digest`| string | not null|
@@ -36,6 +36,7 @@
 |`title`     |	string   | not null|
 |`album_id`  |	integer	 | not null|
 |`artist_id` |  integer	 | not null|
+|`length` |  integer	 | not null|
 
 * index on `title, album_id, artist_id`
 * song belongs to `album, to artist`
@@ -47,8 +48,8 @@
 |Column Name | Data Type | Details |
 |------------| --------- | ------- |
 |`id`        |	integer  | not null primary key, indexed|
-|`artist_id` |	string   | not null|
-
+|`artist_id` |	integer  | not null|
+|`name` |	string   | not null|
 
 * index on `artist_id`
 * album belongs to `an artist`
@@ -62,6 +63,7 @@
 |------------| --------- | ------- |
 |`id`        |	integer  | not null primary key, indexed|
 |`user_id`   |	integer   | not null|
+|`name` |	string   | not null|
 
 
 * index on `user_id`
@@ -77,6 +79,7 @@
 |`id`        |	integer  | not null primary key, indexed|
 |`playlist_id`|	integer   | not null|
 |`song_id`|	integer   | not null|
+|`ord`|	integer   | optional|
 
 
 * index on `playlist_id, song_id`
