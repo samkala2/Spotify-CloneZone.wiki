@@ -21,15 +21,15 @@
 
 ### `Albums`
   * `GET /api/albums` - returns filtered albums
-  * `GET /api/albums/:album_id` - returns a single album
+  * `GET /api/albums/:album_id` - returns a single album with songs 
   * `POST /api/albums` - create a new album
-  * `PATCH /api/posts/:album_id` - edit an album
+  * `PATCH /api/posts/:album_id` - edit an album 
   * `DELETE /api/posts/:album_id` - delete an album
 
 
 ### `Artists`
   * `GET /api/artists` - returns filtered artists
-  * `GET /api/artists/:artist_id` - returns a single artist
+  * `GET /api/artists/:artist_id` - returns a single artist 
   * `POST /api/artists` - create a new artist
   * `PATCH /api/posts/:artist_id` - edit a artist
   * `DELETE /api/posts/:artist_id` - delete a artist
@@ -37,7 +37,7 @@
 
 ### `Playlists`
   * `GET /api/playlists` - returns filtered playlists
-  * `GET /api/playlists/:playlist_id` - returns a single playlist
+  * `GET /api/playlists/:playlist_id` - returns a single playlist with songs
   * `POST /api/playlists` - create a new playlist
   * `PATCH /api/posts/:playlist_id` - edit a playlist
   * `DELETE /api/posts/:playlist_id` - delete a playlist
