@@ -77,7 +77,13 @@
                 artistId: 77,
             }
     },
-
+    ui: {
+        loading: true/false
+    },
+    errors: {
+        login: ["Incorrect username/password combination"],
+        signup: ["password is less than 6 characters", "username already taken"]
+    },
     session: { currentUserId: 1 }
 
     }
