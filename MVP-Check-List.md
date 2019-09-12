@@ -9,7 +9,7 @@
 * User is able to add songs to the playlist successfully
 * User able to lookup created playlists
 
-## 4.Search a Song/ Search an Artist
+## 4.Search Song/ Search an Artist
 * User is able to search a song (system will display other related songs)
 * User is able to search an album (system will display albums songs and related songs)
 
