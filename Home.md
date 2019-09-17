@@ -2,4 +2,4 @@ Welcome to the Spotify-CloneZone wiki!
 
 Heroku URL: https://craftify.herokuapp.com/#/
 
-[Home](full-URL-of-wiki-page)
+[Backend Routes](https://github.com/samkala11/Spotify-CloneZone/wiki/Backend-Routes)
